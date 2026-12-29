@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://finane-delta.vercel.app/sitemap.xml
